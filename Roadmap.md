@@ -16,6 +16,9 @@ This roadmap is subject to change at any time.
   - [ ] macOS
   - [ ] Linux
   - [ ] BSD
+- [ ] Manuals
+  - [ ] Reference manual
+  - [ ] End-user manual
 
 # Execution/Compatibility
 What can DD-DOS run or do?
@@ -25,3 +28,5 @@ What can DD-DOS run or do?
 - [ ] COMMAND.COM
 - [ ] _HELLOW.EXE (MZ, Hello world)
 - [ ] QBASIC.EXE
+- [ ] QBASIC.EXE /EDITOR
+- [ ] EDIT.COM (Calls QBASIC.EXE /EDITOR)
