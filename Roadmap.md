@@ -1,0 +1,13 @@
+- [ ] Interpreter
+  - [ ] Integer operations
+  - [x] Misc.
+- [ ] Interrupts
+  - [ ] BIOS
+  - [ ] DOS
+- [ ] Loader
+  - [x] COM
+  - [ ] MZ
+- [ ] Console Library
+  - [ ] Windows
+  - [ ] macOS
+  - [ ] Linux
