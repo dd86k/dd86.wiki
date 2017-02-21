@@ -1,9 +1,13 @@
+This roadmap is subject to change at any time.
+
 - [ ] Interpreter
   - [ ] Integer operations
   - [x] Misc.
 - [ ] Interrupts
   - [ ] BIOS
   - [ ] DOS
+- [ ] DOS
+  - [ ] CLI
 - [ ] Loader
   - [x] COM
   - [ ] MZ
@@ -11,3 +15,13 @@
   - [ ] Windows
   - [ ] macOS
   - [ ] Linux
+  - [ ] BSD
+
+# Execution/Compatibility
+What can DD-DOS run or do?
+
+- [x] Manual "Hello World"
+- [x] _HELLOW.COM (Hello world)
+- [ ] COMMAND.COM
+- [ ] _HELLOW.EXE (MZ, Hello world)
+- [ ] QBASIC.EXE
