@@ -19,6 +19,10 @@ This roadmap is subject to change at any time.
 - [ ] Manuals
   - [ ] Reference manual
   - [ ] End-user manual
+- [ ] Mouse support
+  - [ ] Windows
+  - [ ] Linux
+  - [ ] macOS
 
 # Execution/Compatibility
 What can DD-DOS run or do?
