@@ -6,6 +6,7 @@ This roadmap is subject to change at any time.
 - [ ] Interrupts
   - [ ] BIOS
   - [ ] DOS
+    - [ ] MS-DOS Services
 - [ ] DOS
   - [ ] PSP
     - [ ] CLI
@@ -13,9 +14,18 @@ This roadmap is subject to change at any time.
   - [x] COM
   - [ ] MZ
 - [ ] Console Library
-  - [ ] Windows
-  - [ ] macOS
-  - [ ] Linux
+  - [ ] Cursor Position
+    - [ ] Windows
+    - [ ] macOS
+    - [ ] Linux
+  - [ ] Window size
+    - [ ] Windows
+    - [ ] macOS
+    - [ ] Linux
+  - [ ] Read a character
+    - [ ] Windows
+    - [ ] macOS
+    - [ ] Linux
 - [ ] Manuals
   - [ ] Reference manual
   - [ ] End-user manual
@@ -40,6 +50,10 @@ What can DD-DOS run or do?
   - [ ] macOS
   - [ ] Linux
 - [ ] EDIT.COM (Calls QBASIC.EXE /EDITOR)
+  - [ ] Windows
+  - [ ] macOS
+  - [ ] Linux
+- [ ] Rogue (Original game)
   - [ ] Windows
   - [ ] macOS
   - [ ] Linux
