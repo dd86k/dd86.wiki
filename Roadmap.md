@@ -3,7 +3,7 @@ This roadmap is subject to change at any time.
 - [ ] Interpreter
   - [ ] Intel 8086
     - [ ] Integer operations
-    - [ ] Flag
+    - [ ] Status flags
     - [ ] Operations with ModR/M
     - [ ] Misc.
 - [ ] Interrupts
