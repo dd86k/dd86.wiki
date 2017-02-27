@@ -1,8 +1,11 @@
 This roadmap is subject to change at any time.
 
 - [ ] Interpreter
-  - [ ] Integer operations
-  - [ ] Misc.
+  - [ ] Intel 8086
+    - [ ] Integer operations
+    - [ ] Flag
+    - [ ] Operations with ModR/M
+    - [ ] Misc.
 - [ ] Interrupts
   - [ ] BIOS
   - [ ] DOS
