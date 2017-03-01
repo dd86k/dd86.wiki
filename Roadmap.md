@@ -2,11 +2,11 @@ This roadmap is subject to change at any time.
 
 | Module | Progress | 
 | ------ | -------- |
-| Intel8086 | `[====      ] 40%` |
-| Inteli486 | `[          ] 0%` |
-| Interrupt Handler | `[===       ] 30%` |
-| File Loader | `[====      ] 40%` |
-| Console Library | `[===       ] 30%` |
+| Intel8086 | 40% |
+| Inteli486 | 0% |
+| Interrupt Handler | 30% |
+| File Loader | 40% |
+| Console Library | 30% |
 
 # Execution/Compatibility/Tests
 What can DD-DOS run or do?
