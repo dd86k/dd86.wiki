@@ -1,41 +1,12 @@
 This roadmap is subject to change at any time.
 
-- [ ] Interpreter
-  - [ ] Intel 8086
-    - [ ] Integer operations
-    - [ ] Status flags
-    - [ ] Operations with ModR/M
-    - [ ] Misc.
-- [ ] Interrupts
-  - [ ] BIOS
-  - [ ] DOS
-    - [ ] MS-DOS Services
-- [ ] DOS
-  - [ ] PSP
-    - [ ] CLI
-- [ ] Loader
-  - [x] COM
-  - [ ] MZ
-- [ ] Console Library
-  - [ ] Cursor Position
-    - [ ] Windows
-    - [ ] macOS
-    - [ ] Linux
-  - [ ] Window size
-    - [ ] Windows
-    - [ ] macOS
-    - [ ] Linux
-  - [ ] Read a character
-    - [ ] Windows
-    - [ ] macOS
-    - [ ] Linux
-- [ ] Manuals
-  - [ ] Reference manual
-  - [ ] End-user manual
-- [ ] Mouse support
-  - [ ] Windows
-  - [ ] Linux
-  - [ ] macOS
+| Module | Progress | 
+| ------ | -------- |
+| Intel8086 | `[====      ] 40%` |
+| Inteli486 | `[          ] 0%` |
+| Interrupt Handler | `[===       ] 30%` |
+| File Loader | `[====      ] 40%` |
+| Console Library | `[===       ] 30%` |
 
 # Execution/Compatibility/Tests
 What can DD-DOS run or do?
