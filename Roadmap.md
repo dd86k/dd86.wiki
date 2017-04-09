@@ -12,9 +12,9 @@ This roadmap is subject to change at any time.
 What can DD-DOS run or do?
 
 - [x] Manual "Hello World"
-- [x] _HELLOW.COM (Hello world)
+- [x] HELLOW.COM (Hello world)
 - [ ] COMMAND.COM
-- [ ] _HELLOW.EXE (MZ, Hello world)
+- [ ] HELLOW.EXE (Hello world)
 - [ ] QBASIC.EXE
   - [ ] Windows
   - [ ] macOS
