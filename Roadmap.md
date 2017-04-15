@@ -2,11 +2,20 @@ This roadmap is subject to change at any time.
 
 | Module | Progress | 
 | ------ | -------- |
-| Intel8086 | 40% |
-| Inteli486 | 0% |
+| Interpreter | 50% |
+| - Intel8086 | 40% |
+| - Inteli486 | 0% |
 | Interrupt Handler | 30% |
 | File Loader | 40% |
 | Console Library | 30% |
+
+- [ ] Settings
+- [ ] Mouse integration
+- [ ] Lightpen integration
+- [ ] Virtual disk
+- [ ] Virtual diskette
+- [ ] User Manual
+- [ ] Reference Manual (In the works)
 
 # Execution/Compatibility/Tests
 What can DD-DOS run or do?
