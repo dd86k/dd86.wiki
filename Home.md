@@ -10,6 +10,6 @@ The reference manual includes all technical information and inner workings about
 
 Usually the Github version will have the latest version.
 
-| Mirror | Version |
-|---|---|
-| [Github](https://dd86k.github.io/docs/dd-dos-reference-manual.pdf) | v0.6.2 |
+| Mirror | Type | Version |
+|---|---|---|
+| [Github](https://dd86k.github.io/docs/dd-dos-reference-manual.pdf) | PDF | v0.6.2 |
