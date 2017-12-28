@@ -1,16 +1,4 @@
-This roadmap is subject to change at any time.
-
-| Module | Progress | 
-| --- | --- |
-| Interpreter | 30% |
-| - Intel 8086 | 50% |
-| - Intel i486 | 10% |
-| DD-DOS | 30% |
-| - Interrupt Handler (IBM PC) | 30% |
-| File Loader | 40% |
-| Console Library | 30% |
-
-## Generic TODO list
+# Generic TODO list
 
 - [ ] Settings
 - [ ] Mouse integration
@@ -24,7 +12,7 @@ This roadmap is subject to change at any time.
 # Execution/Compatibility/Tests
 What can DD-DOS run or do?
 
-- [x] Manual "Hello World"
+- [x] Embedded "Hello World" in code
 - [x] HELLOW.COM (Hello world)
 - [ ] COMMAND.COM
 - [ ] HELLOW.EXE (Hello world)
@@ -36,11 +24,11 @@ What can DD-DOS run or do?
   - [ ] Windows
   - [ ] macOS
   - [ ] Linux
-- [ ] EDIT.COM (Calls QBASIC.EXE /EDITOR)
+- [ ] EDIT.COM (Calls `QBASIC.EXE /EDITOR`)
   - [ ] Windows
   - [ ] macOS
   - [ ] Linux
-- [ ] Rogue (Original game)
+- [ ] Rogue (Original game!)
   - [ ] Windows
   - [ ] macOS
   - [ ] Linux
