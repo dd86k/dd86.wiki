@@ -8,7 +8,7 @@ Currently, there are no user manual since dd-dos is still very young and may cha
 
 The reference manual includes technical information and some implementation details about dd-dos.
 
-Usually the Github version will have the latest version.
+Usually the Github version will have the latest version, but the Wiki might be more up-to-date on a few things.
 
 | Mirror | Type | Version | Last update |
 |---|---|---|---|
