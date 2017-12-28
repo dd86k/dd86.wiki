@@ -11,5 +11,5 @@ The reference manual includes technical information and some implementation deta
 Usually the Github version will have the latest version.
 
 | Mirror | Type | Version | Last update |
-|---|---|---|
+|---|---|---|---|
 | [Github](https://dd86k.github.io/docs/dd-dos-reference-manual.pdf) | PDF | v0.6.2 | 2017-04-29 |
