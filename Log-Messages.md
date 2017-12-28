@@ -1,12 +1,9 @@
-The keyword in the square brackets used to mean something, a re-definition is on the to-do list.
+Simply enough, log messages are enabled using the -V (verbose) option.
 
-These messages will only appear on the console screen if `Verbose` is set.
+Log messages are formatted like so:
+```
+[XXXX] M
+```
+where XXXX represents a textual form of a log level (the classical INFO, WARN, etc.) and M being the message.
 
-The most important parts are:
-
-- `[VMxx]` means it's a Virtual Machine message, all log dd-dos messages use this prefix.
-- `[xxNx]` designs which module/source file. E.g. L for _Loader.d_.
-- `[xxxN]` designs the type/nature of the message.
-  - `I` - Informal
-  - `W` - Warning
-  - `E` - Error
+Logging into a file is currently not implemented, but planned.
