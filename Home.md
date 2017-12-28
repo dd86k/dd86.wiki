@@ -1,12 +1,12 @@
 Welcome to the dd-dos wiki!
 
-## DD-DOS User Manual
+## User Manual
 
 Currently, there are no user manual since dd-dos is still very young and may change too often.
 
-## DD-DOS Reference Manual
+## Reference Manual
 
-The reference manual includes all technical information and inner workings about dd-dos. It is mostly indented for developers.
+The reference manual includes technical information and some implementation details about dd-dos.
 
 Usually the Github version will have the latest version.
 
