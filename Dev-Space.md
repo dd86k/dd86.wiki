@@ -26,7 +26,9 @@ Using `dub build` will result in a debugging build.
 
 For a plain build, `dub build -b plain` is fine for the default settings.
 
-For a release build, `dub build -b release-nobounds` should be the most optimized.
+For an optimized build, `dub build -b release-nobounds` should be the most optimized.
+
+Official releases SHOULD use `dub build -b release-nobounds --compiler=ldc2`.
 
 ## Testing
 
