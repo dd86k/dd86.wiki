@@ -1,34 +1,29 @@
-# Generic TODO list
+# Short-term goals
+- Interpreter
+  - Complete 8086 interpreter
 
-- [ ] Settings
-- [ ] Mouse integration
-- [ ] Lightpen integration
-- [ ] Virtual disk
-- [ ] Virtual diskette
-- [ ] Virtual CD
-- [ ] User Manual (After reaching 1.0)
-- [ ] Reference Manual (In the works!)
+# Medium-term goals
+- Interpreter
+  - Complete i486 interpreter
+- Settings
 
-# Execution/Compatibility/Tests
-What can DD-DOS run or do?
+# Long-term goals
+- Interpreter
+  - Dynamic memory -- Allocate on the go
+- DD-DOS
+  - Virtual disk support
+  - Virtual diskette support
+  - Virtual mouse support and light-pen intregration
+- User manual
 
-- [x] Embedded "Hello World" in code
-- [x] HELLOW.COM (Hello world)
+# Current Progress
+What can DD-DOS run or do so far?
+
+- [x] Embedded "Hello World" in machine code
+- [x] HELLOW.COM (Hello world, COM)
+- [ ] HELLOW.EXE (Hello world, MZ)
 - [ ] COMMAND.COM
-- [ ] HELLOW.EXE (Hello world)
 - [ ] QBASIC.EXE
-  - [ ] Windows
-  - [ ] macOS
-  - [ ] Linux
 - [ ] QBASIC.EXE /EDITOR
-  - [ ] Windows
-  - [ ] macOS
-  - [ ] Linux
 - [ ] EDIT.COM (Calls `QBASIC.EXE /EDITOR`)
-  - [ ] Windows
-  - [ ] macOS
-  - [ ] Linux
 - [ ] Rogue (Original game!)
-  - [ ] Windows
-  - [ ] macOS
-  - [ ] Linux
