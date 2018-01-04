@@ -1,11 +1,17 @@
 # Short-term goals
 - Interpreter
   - Complete 8086 interpreter
+- DD-DOS
+  - Complete EXE support (relocations!)
 
 # Medium-term goals
 - Interpreter
   - Complete i486 interpreter
 - Settings
+- DD-DOS
+  - Add shellhost/script engine
+  - Add `-c COMMAND` support
+- Add more unittests
 
 # Long-term goals
 - Interpreter
@@ -13,7 +19,8 @@
 - DD-DOS
   - Virtual disk support
   - Virtual diskette support
-  - Virtual mouse support and light-pen intregration
+  - Virtual mouse support and light-pen integration
+- Remake logger module
 - User manual
 
 # Current Progress
