@@ -22,7 +22,7 @@ Welcome! This page is dedicated to developers or people who simply wants to buil
 
 ## Building
 
-Using `dub build` will result in a debugging build.
+Using `dub build` will compile a debug build.
 
 For a plain build, `dub build -b plain` is fine for the default settings.
 
@@ -32,7 +32,7 @@ Official releases SHOULD use `dub build -b release-nobounds --compiler=ldc2`.
 
 ## Testing
 
-Using `dub test` will compile and run all tests defined in tests/, which includes
+Using `dub test` will compile and run all tests defined in `tests/`, which includes
 - dd-dos.d -- DD-DOS unittests
 - Interpreter.d -- Interpreter unittests
 - Utilities.d -- Utilities unittests
