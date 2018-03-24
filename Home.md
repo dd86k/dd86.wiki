@@ -5,7 +5,7 @@ What is DD-DOS exactly?
 
 dd-dos is an x86 emulator that includes a virtual DOS (DD-DOS) operating system as an operating system layer.
 
-It is not a DOS operating system!
+dd-dos is not an operating system!
 
 # User Manual
 
