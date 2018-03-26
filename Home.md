@@ -11,12 +11,12 @@ dd-dos is not an operating system!
 
 Currently, there are no user manual since dd-dos is still very young and may change too often.
 
-# Reference Manual
+# Technical Manual
 
-The reference manual includes technical information and some implementation details about dd-dos.
+The technical manual includes technical information and some implementation details about dd-dos.
 
 Usually the Github version will have the latest version, but the Wiki might be more up-to-date on a few things.
 
 | Mirror | Type | Version | Last update |
 |---|---|---|---|
-| [Github](https://dd86k.github.io/docs/dd-dos-reference-manual.pdf) | PDF | v0.6.3 | 2018-01-06 |
+| [Github](https://dd86k.github.io/docs/dd-dos-reference-manual.pdf) | PDF | v0.6.5 | 2018-03-26 |
