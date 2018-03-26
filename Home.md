@@ -19,4 +19,4 @@ Usually the Github version will have the latest version, but the Wiki might be m
 
 | Mirror | Type | Version | Last update |
 |---|---|---|---|
-| [Github](https://dd86k.github.io/docs/dd-dos-reference-manual.pdf) | PDF | v0.6.5 | 2018-03-26 |
+| [Github](https://dd86k.github.io/docs/dd-dos-manual.pdf) | PDF | v0.6.5 | 2018-03-26 |
