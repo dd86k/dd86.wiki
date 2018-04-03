@@ -3,7 +3,7 @@ Welcome to the dd-dos wiki!
 # About
 What is DD-DOS exactly?
 
-dd-dos is an i8086+DOS emulator, introducing itself as an interactive layer (ala NTVDM).
+dd-dos aims to be a DOS emulator to replace NTVDM
 
 dd-dos is not an operating system!
 
@@ -14,8 +14,6 @@ Currently, there are no user manuals.
 # Technical Manual
 
 The Technical Manual includes technical information and implementation details about dd-dos.
-
-Usually the Github version will have the latest version, but the Wiki might be more up-to-date on a few things.
 
 | Mirror | Type | Version | Last update |
 |---|---|---|---|
