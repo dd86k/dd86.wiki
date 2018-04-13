@@ -1,7 +1,7 @@
 Welcome to the dd-dos wiki!
 
 # About
-What is DD-DOS exactly?
+What is dd-dos exactly?
 
 dd-dos aims to be a DOS emulator to replace NTVDM
 
