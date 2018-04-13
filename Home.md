@@ -17,4 +17,4 @@ The Technical Manual includes technical information and implementation details a
 
 | Mirror | Type | Version | Last update |
 |---|---|---|---|
-| [Github](https://dd86k.github.io/docs/dd-dos-manual.pdf) | PDF | v0.7.0 | 2018-04-08 |
+| [Github](https://dd86k.github.io/docs/dd-dos-manual.pdf) | PDF | v0.7.1 | 2018-04-13 |
