@@ -7,6 +7,10 @@ dd-dos aims to be a DOS emulator to replace NTVDM
 
 dd-dos is not an operating system!
 
+# DD-DOS Capabilities
+
+To acknowledge dd-dos' current abilities, head over to the [Roadmap](https://github.com/dd86k/dd-dos/wiki/Roadmap).
+
 # User Manual
 
 Currently, there are no user manuals.
