@@ -3,7 +3,7 @@ What can DD-DOS do so far?
 - [x] Embed "Hello World" in machine code and run it
 - [x] Execute HELLOW.COM (Hello world, COM)
 - [ ] Execute HELLOW.EXE (Hello world, MZ)
-- [ ] Execute COMMAND.COM
+- [ ] Execute an invalid EXE (PE32) and display "This program cannot be run in DOS mode"
 - [ ] Execute QBASIC.EXE
 - [ ] Execute QBASIC.EXE /EDITOR
 - [ ] Execute EDIT.COM (`QBASIC.EXE /EDITOR`)
