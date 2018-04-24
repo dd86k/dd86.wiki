@@ -1,21 +1,21 @@
 Welcome to the dd-dos wiki!
 
-# About
+## About
 What is dd-dos exactly?
 
 dd-dos aims to be a DOS emulator to replace NTVDM
 
 dd-dos is not an operating system!
 
-# DD-DOS Capabilities
+## DD-DOS Capabilities
 
 To acknowledge dd-dos' current abilities, head over to the [Roadmap](https://github.com/dd86k/dd-dos/wiki/Roadmap).
 
-# User Manual
+## User Manual
 
 Currently, there are no user manuals.
 
-# Technical Manual
+## Technical Manual
 
 The Technical Manual includes technical information and implementation details about dd-dos.
 
