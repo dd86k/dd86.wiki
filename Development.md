@@ -1,13 +1,9 @@
 ## Testing
 
-Using `dub test` will compile and run all tests defined in `tests/`, which includes
-- dd-dos.d -- DD-DOS unittests
-- Interpreter.d -- Interpreter unittests
-- Utilities.d -- Utilities unittests
+Using `dub test` will compile and run all tests in `tests/`.
 
 ## Benchmarking
 
-Using `dub test -b bench` will compile and run benchmarks defined in bench/, which includes
-- Benchmark.d -- Utilities benchmark
+Using `dub test -b bench` will compile and run benchmarks defined in `bench/`.
 
 Currently, only `MemString` is benchmarked.
