@@ -15,6 +15,8 @@ Currently, there are no user manuals.
 
 The Technical Reference Manual includes technical information and implementation details about DD-DOS.
 
+Please note that the PDF/A-1a version is a lot heavier than the normal version. It is only intended for long-term storage.
+
 | Mirror | Type | Version | Last update |
 |---|---|---|---|
 | [Github](https://dd86k.github.io/docs/dd-dos-manual.pdf) | PDF | 2018.1 | 2018-07-07 |
