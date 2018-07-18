@@ -4,17 +4,17 @@ At first, while DOSBox is an almost-perfect solution, I wanted a native dosemu e
 
 Secondly, NTDVM only exists on 32-bit versions of Windows. By emulating the entire PC, dd-dos plans to be ran on many platforms.
 
-Finally, being a project that indirectly involves low-level-related topics, dd-dos is my biggest and largest challenge yet in which I like to work with. It's also used in showcasing my abilities in interviews.
+Therefore, I wanted a project that can be run on any platforms, replacing NTDVM and dosemu.
 
 # Why in D?
 
-D is supported on major platforms (Windows, macOS, Linux, most BSDs) and instruction sets (x86, ARM), which makes it a prime candidate for multi-platform support.
+D is supported on major platforms (Windows, macOS, Linux, most BSDs) and instruction sets (x86, ARM, etc.), which makes it a prime candidate for multi-platform support.
 
 D also has a nice set of language features, such as `@property`, `align`, default parameter values (still available in extern (C)), and included unit testing.
 
 ## Why strictly in betterC?
 
-While I find D a good language, I do not need any features from the D runtime.
+While I find D a good language, I do not need any features from the D runtime, including the Garbage Collector.
 
 # When does a stable release will come out?
 
