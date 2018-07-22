@@ -1,5 +1,5 @@
 ## About
-DD-DOS is not an operating system, but aims to be a DOS emulation to replace NTVDM and dosemu.
+DD-DOS is not an operating system, but aims to be a DOS emulation layer to replace NTVDM and dosemu.
 
 ## DD-DOS Capabilities
 
