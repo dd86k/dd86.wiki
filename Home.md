@@ -13,6 +13,8 @@ Currently, there are no user manuals. A user manual will be created once DD-DOS 
 
 The Technical Reference Manual includes technical information and implementation details about DD-DOS, useful for developers who wish to either help develop DD-DOS or write programs for DD-DOS.
 
+The revisions are formatted as YEAR.MINOR (YYYY.N) where YEAR is the publishing year and MINOR is the minor revision for the publishing year.
+
 Please note that the PDF/A-1a version is a lot heavier than the normal version, since it is intended for long-term storage, embedding every resource (like fonts) into the document.
 
 | Mirror | Type | Revision | Last update |
