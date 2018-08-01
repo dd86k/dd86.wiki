@@ -18,4 +18,4 @@ The revisions are formatted as YEAR.MINOR (YYYY.N) where YEAR is the publishing 
 | Mirror | Type | Revision | Last update |
 |---|---|---|---|
 | [Github](https://dd86k.github.io/docs/dd-dos-manual.pdf) | PDF | 2018.2 | 2018-08-01 |
-| [Github](https://dd86k.github.io/docs/dd-dos-manual-a.pdf) | PDF/A-1a (ISO 19005-1) | 2018.1 | 2018-08-01 |
+| [Github](https://dd86k.github.io/docs/dd-dos-manual-a.pdf) | PDF/A-1a (ISO 19005-1) | 2018.2 | 2018-08-01 |
