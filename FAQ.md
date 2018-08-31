@@ -1,6 +1,6 @@
 # Why does this exist?
 
-At first, while DOSBox is an great solution, I wanted a NTDVM-like experience on Windows, being able to run executables in the command line and stay in the command line. Note: dosemu does not work under Windows 10's Linux subsystem.
+At first, while DOSBox is a great solution, I wanted a NTDVM-like experience on Windows, being able to run executables in the command line and stay in the command line. Note: dosemu does not work under Windows 10's Linux subsystem.
 
 Secondly, NTDVM only exists on 32-bit versions of Windows. By emulating the entire IBM PC, dd-dos plans to be ran on many platforms.
 
