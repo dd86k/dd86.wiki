@@ -2,7 +2,7 @@
 
 At first, while DOSBox is a great solution, I wanted a NTDVM-like experience on Windows, being able to run executables in the command line and stay in the command line. Note: dosemu does not work under Windows 10's Linux subsystem.
 
-Secondly, NTDVM only exists on 32-bit versions of Windows. By emulating the entire IBM PC, dd-dos plans to be ran on many platforms.
+Secondly, NTDVM only exists on 32-bit versions of Windows. By emulating the IBM PC, dd/86 plans to be ran on many platforms.
 
 Therefore, I wanted a project that can be run on any platforms, replacing NTDVM and dosemu.
 
@@ -14,8 +14,8 @@ D has a great standard that works on all platforms and lets me have precise cont
 
 ## Why strictly in betterC?
 
-While D is a good language, I do not need any features from the D runtime, including the Garbage Collector, restricting myself to the standard C runtimes.
+While D is a good language, I do not need any features from the D runtime, including the Garbage Collector, restricting myself to the standard C runtime.
 
 # When does a stable release will come out?
 
-I'm clueless myself. You can still check out the [Roadmap](https://github.com/dd86k/dd-dos/wiki/Roadmap), email me, or send me a message over some messaging platform.
+I'm clueless myself. You can still check out the [Roadmap](https://github.com/dd86k/dd86/wiki/Roadmap), email me, or send me a message over some messaging platform.
