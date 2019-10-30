@@ -1,5 +1,3 @@
-What can DD-DOS do so far?
-
 - [x] Embed "Hello World" in machine code and run it
 - [x] Execute HELLOW.COM (Hello world, COM)
 - [x] Display "This program cannot be run in DOS mode" from a PE32 image
@@ -13,22 +11,17 @@ What can DD-DOS do so far?
 - [ ] Play Rogue (the original game!)
 
 # Short-term goals
-- Interpreter
-  - [ ] Complete 8086 interpreter
-- DD-DOS
-  - [ ] Complete EXE support
+- [ ] Complete 8086 interpreter
+- [ ] Complete EXE support
 
 # Medium-term goals
-- Interpreter
-  - [ ] Complete i486 interpreter
-- DD-DOS
-  - [ ] Virtual disk support (folder)
-  - [ ] Virtual diskette support (folder)
+- [ ] Complete i486 interpreter
+- [ ] Virtual disk support (folder)
+- [ ] Virtual diskette support (folder)
 
 # Long-term goals
 - Settings (including more CLI options)
-- Interpreter
-  - Dynamic memory -- Allocate on the go ("ballooning")
+- Dynamic memory -- Allocate on the go ("ballooning")
 - Add shellhost/script engine
 - Add `-c COMMAND` support
 - Virtual disk support (e.g. VDI, VMDK, etc.)
